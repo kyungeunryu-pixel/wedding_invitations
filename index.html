@@ -350,6 +350,75 @@ body.rsvp-modal-open {
   cursor: pointer;
 }
 </style>
+  /* 오시는 길 카드 */
+.map-card {
+  width: calc(100% - 24px);
+  max-width: 476px;
+  box-sizing: border-box;
+  margin: 16px auto;
+  padding: 24px 18px;
+  background: #fff;
+  border: 1px solid #eee6e8;
+  border-radius: 20px;
+  color: #29282b;
+}
+
+.map-eyebrow {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b38b95;
+}
+
+.map-title {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.map-frame {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f7f5f5;
+}
+
+.map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 250px;
+  border: 0;
+}
+
+.map-address {
+  padding-top: 18px;
+  text-align: center;
+}
+
+.map-address strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.map-address p {
+  margin: 8px 0 16px;
+  color: #82777b;
+  font-size: 12px;
+}
+
+.map-address a {
+  display: inline-block;
+  margin: 3px;
+  padding: 9px 12px;
+  border: 1px solid #f0dfe4;
+  border-radius: 999px;
+  background: #fff0f3;
+  color: #784653;
+  font-size: 11px;
+  text-decoration: none;
+}
 </head>
 <body><main>
 <section class="page cover" id="home" aria-label="첫 화면"><div class="cover-photo"><img src="images/cover.jpg" alt="신랑 신부 사진" onerror="this.style.display='none'"></div><div class="cover-content"><div class="cover-top"></div><div class="cover-copy"><p class="greeting">♥저희 결혼할게요♥</p><p class="date">2027. 07. 10. (토) · 13:00</p><p class="names">신랑 천정민　·　신부 류경은</p><p class="invite"></p></div><div class="scroll">
@@ -377,6 +446,40 @@ body.rsvp-modal-open {
 저희의 새로운 시작을 따뜻한 마음으로
 함께 축복해 주시면 감사하겠습니다.</p>
 <div class="rule"></div>
+  <!-- 오시는 길 -->
+<section class="map-card" id="location">
+  <p class="map-eyebrow">LOCATION</p>
+  <h2 class="map-title">오시는 길</h2>
+
+  <div class="map-frame">
+    <iframe
+      src="https://maps.google.com/maps?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EB%AA%A9%ED%8F%AC%EC%8B%9C%20%EB%82%A8%EB%86%8D%EB%A1%9C%209%20%EC%98%88%EC%88%A0%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98&output=embed"
+      width="100%"
+      height="280"
+      style="border:0;"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="목포 예술웨딩컨벤션 지도">
+    </iframe>
+  </div>
+
+  <div class="map-address">
+    <strong>예술웨딩컨벤션</strong>
+    <p>전라남도 목포시 남농로 9</p>
+    <a href="https://map.naver.com/p/search/%EB%AA%A9%ED%8F%AC%20%EC%98%88%EC%88%A0%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98"
+       target="_blank" rel="noopener noreferrer">
+      네이버 지도
+    </a>
+    <a href="https://map.kakao.com/link/search/%EB%AA%A9%ED%8F%AC%20%EC%98%88%EC%88%A0%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98"
+       target="_blank" rel="noopener noreferrer">
+      카카오맵
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EB%AA%A9%ED%8F%AC%EC%8B%9C%20%EB%82%A8%EB%86%8D%EB%A1%9C%209"
+       target="_blank" rel="noopener noreferrer">
+      구글 지도
+    </a>
+  </div>
+</section>
 <div class="card"><div class="row"><div class="key">예식 일시</div><div>2027년 7월 10일 (토) 오후 1시</div></div><div class="row"><div class="key">예식 장소</div><div>목포 예술웨딩컨벤션</div></div><div class="row"><div class="key">주소</div><div>목포시 용해동 926-14</div></div><div class="actions"><a class="pill primary" target="_blank" rel="noopener" href="https://map.naver.com/p/search/목포%20예술웨딩컨벤션">네이버 지도</a><a class="pill" target="_blank" rel="noopener" href="https://map.kakao.com/?q=목포%20예술웨딩컨벤션">카카오맵</a><a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=목포%20예술웨딩컨벤션">구글 지도</a></div></div><div class="card">
 <p class="account-title">오시는 길</p>
 <p class="small"><strong>대중교통으로</strong><br>
